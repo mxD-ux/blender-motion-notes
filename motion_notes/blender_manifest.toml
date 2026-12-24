@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "motion_notes"
+version = "1.1.0"
+name = "Motion Notes"
+tagline = "Pin feedback to moving parts and export notes as JSON"
+maintainer = "Motion Notes contributors"
+type = "add-on"
+tags = ["Animation", "3D View"]
+blender_version_min = "5.1.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Export motion notes as local JSON files and open their folder"

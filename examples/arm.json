@@ -1,0 +1,118 @@
+{
+  "schema": "motion-notes/1",
+  "exported": "2026-12-24T08:23:50.582738+00:00",
+  "scene": "Arm study",
+  "frame": 24,
+  "fps": 24.0,
+  "units": "METRIC",
+  "scale_length": 1.0,
+  "up": "Z",
+  "marks": [
+    {
+      "id": 1,
+      "tag": "#01",
+      "type": "POINT",
+      "label": "Pivot",
+      "note": "",
+      "frame": 24,
+      "action_at_mark": "",
+      "object": "Pivot.004",
+      "action_now": "",
+      "world_at_mark": [
+        -1.5243196487426758,
+        -0.9240000247955322,
+        1.7433562278747559
+      ],
+      "world_now": [
+        -1.5243196487426758,
+        -0.9240000247955322,
+        1.7433562278747559
+      ],
+      "warning": "",
+      "local_at_mark": [
+        -0.004319667816162109,
+        -0.006643731612712145,
+        0.05499999225139618
+      ],
+      "triangle_vertex_ids": [
+        19,
+        171,
+        95
+      ],
+      "weights": [
+        0.3047943711280823,
+        0.36367249488830566,
+        0.33153313398361206
+      ],
+      "evaluated_face": 219,
+      "evaluated_vertex_count": 228,
+      "parents": [],
+      "collections": [
+        "Collection"
+      ]
+    },
+    {
+      "id": 2,
+      "tag": "#02",
+      "type": "POINT",
+      "label": "Wrist",
+      "note": "Lift two frames later",
+      "frame": 24,
+      "action_at_mark": "",
+      "object": "Wrist.004",
+      "action_now": "",
+      "world_at_mark": [
+        1.88028883934021,
+        -0.6089999675750732,
+        3.1501169204711914
+      ],
+      "world_now": [
+        1.88028883934021,
+        -0.609000027179718,
+        3.1501169204711914
+      ],
+      "warning": "",
+      "local_at_mark": [
+        -0.0005714893341064453,
+        -0.005780908744782209,
+        0.054999928921461105
+      ],
+      "triangle_vertex_ids": [
+        19,
+        171,
+        95
+      ],
+      "weights": [
+        0.2984549403190613,
+        0.3537585437297821,
+        0.34778648614883423
+      ],
+      "evaluated_face": 219,
+      "evaluated_vertex_count": 228,
+      "parents": [],
+      "collections": [
+        "Collection"
+      ],
+      "suggested_world_delta": [
+        -0.35809326171875,
+        0.094879150390625,
+        0.7614593505859375
+      ],
+      "direction_tip_now": [
+        1.52219557762146,
+        -0.514120876789093,
+        3.911576271057129
+      ],
+      "interpretation": "Direction sketched in the view plane. Length does not imply travel"
+    }
+  ],
+  "relations": [
+    {
+      "source": 1,
+      "target": 2,
+      "kind": "HINGE",
+      "meaning": "Hinge",
+      "note": "Keep the base still"
+    }
+  ]
+}

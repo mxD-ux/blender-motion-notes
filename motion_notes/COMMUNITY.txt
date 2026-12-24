@@ -1,0 +1,18 @@
+Motion Notes
+
+The first person sharing this tool wanted a simpler way to show Codex
+which parts of a game animation should move together.
+
+The initial sharer requests no personal credit. Use the tool, study it,
+change it, rename it, share your version, or maintain a fork. You do not
+need to contact the initial sharer for permission to do any of that
+under the license.
+
+The Blender add-on is licensed under GPL-3.0-or-later. See COPYING.
+Keep applicable license, copyright and other required notices, and
+provide the corresponding source as required when distributing.
+The preference about personal credit is limited to the initial sharer.
+It does not waive anyone else's rights or notices.
+
+OpenAI Codex generated the initial code and automated tests.
+You can run this add-on offline without a Codex account.

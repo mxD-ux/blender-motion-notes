@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.blend
+*.blend[0-9]*
+*.zip
+motion-notes/
+*.log
+.DS_Store
+Thumbs.db
